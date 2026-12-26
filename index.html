@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><meta name="color-scheme" content="light dark"><meta name="apple-mobile-web-app-title" content="Midas box">
+<title>Midas box</title><link rel="icon" href="icon.svg"><link rel="stylesheet" href="page.css"></head><body><main>
+<noscript>This page needs JavaScript.</noscript>
+<form id="login" hidden>
+ <h1>Midas box</h1><p class="sub">Paste your GitHub access key. It stays in this browser, and it can only see and press this box.</p>
+ <label for="key">Access key</label><input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="keyerr">
+ <p class="err" id="keyerr" role="alert"></p><button class="b main" id="open">Open</button>
+ <details><summary>How to make the key</summary><ol>
+  <li><a id="make" target="_blank" rel="noopener noreferrer">Open GitHub's new key page</a> and sign in.</li>
+  <li>Under Repository access, choose Only select repositories, then midas-box.</li>
+  <li>Under Permissions, check that Actions is Read and write and Contents is Read-only.</li>
+  <li>Press Generate token, copy it and paste it here.</li></ol></details>
+</form>
+<div id="app" hidden>
+ <p class="label">Vast credit left</p><h1 id="credit"></h1><p class="sub" id="days"></p>
+ <section><h2 id="st"><span class="dot"></span><span id="stt"></span></h2><p class="sub" id="gpu"></p>
+  <button class="b main" id="power"></button><p class="note" id="note" role="status"></p><button class="b danger" id="force" hidden>Turn off anyway</button></section>
+ <section><h3>Taking money now</h3><div id="now"></div></section>
+ <section><h3>Already spent</h3><div id="spent"></div></section>
+ <footer><span id="at"></span><button class="b" id="again">Check again</button></footer>
+ <button class="link" id="forget">Remove the key from this browser</button>
+</div></main><script src="page.js"></script></body></html>
